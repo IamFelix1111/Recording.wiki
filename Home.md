@@ -1,6 +1,6 @@
 # Recording
 
-<img src="https://raw.githubusercontent.com/IamFelix1111/Recording/master/icon.svg" width="128" height="128" style="float: right" alt="Recording icon"/>
+<img src="icon.svg" width="128" height="128" style="float: right" alt="Recording icon"/>
 
 零外部依赖的 Windows 屏幕录制工具，仅使用系统原生 API（DXGI / GDI / Media Foundation / Win32），
 原生 Win32 图形界面 + 系统托盘。构建产物为**单文件 exe**（运行库全部静态链接，无需任何 DLL）。
